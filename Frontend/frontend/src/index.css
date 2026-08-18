@@ -1,0 +1,55 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:#F8FAFC;
+  color:#111827;
+}
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+button{
+  font-family:'Poppins',sans-serif;
+  cursor:pointer;
+}
+
+img{
+  max-width:100%;
+}
+
+:root{
+
+  --primary:#0F766E;
+
+  --primary-hover:#115E59;
+
+  --accent:#17958A;
+
+  --navbar:#0F172A;
+
+  --background:#F8FAFC;
+
+  --card:#ffffff;
+
+  --text:#111827;
+
+  --gray:#6B7280;
+
+  --border:#E5E7EB;
+
+  --shadow:0 10px 30px rgba(0,0,0,.08);
+
+  --radius:14px;
+
+}

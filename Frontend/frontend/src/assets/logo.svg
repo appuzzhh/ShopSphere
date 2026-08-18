@@ -1,0 +1,22 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#17958a"/>
+      <stop offset="100%" stop-color="#0b4a45"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#logoGrad)"/>
+
+  <circle cx="32" cy="30" r="14" fill="none" stroke="#ffffff" stroke-width="2.4" opacity="0.9"/>
+  <ellipse cx="32" cy="30" rx="14" ry="5.5" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.55"/>
+  <ellipse cx="32" cy="30" rx="5.5" ry="14" fill="none" stroke="#ffffff" stroke-width="1.6" opacity="0.55"/>
+
+  <path
+    d="M26 26c0-3.5 2.7-5.5 6-5.5s6 2 6 5.5c0 2.6-2 3.6-4.5 4.3l-1.7.5c-2.7.8-3.8 1.8-3.8 4 0 2.6 2.2 4.7 5 4.7 2.3 0 4.2-1.2 4.8-3.2"
+    fill="none"
+    stroke="#ffffff"
+    stroke-width="3.2"
+    stroke-linecap="round"
+  />
+</svg>

@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build output
+build/
+**/build/
+dist/
+**/dist/
+coverage/
+**/coverage/
+out/
+**/out/
+
+# .NET generated folders
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/*.user
+**/*.suo
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+*.log.*
+logs/
+log/
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.tmp
+*.swp

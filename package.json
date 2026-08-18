@@ -1,0 +1,15 @@
+{
+  "name": "shopsphere",
+  "version": "1.0.0",
+  "description": "ShopSphere - Full Stack E-commerce Application",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix Frontend/frontend start",
+    "build": "npm --prefix Frontend/frontend build",
+    "test": "npm --prefix Frontend/frontend test",
+    "install-all": "npm install && npm --prefix Frontend/frontend install"
+  },
+  "dependencies": {
+    "react-icons": "^5.7.0"
+  }
+}
