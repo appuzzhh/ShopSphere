@@ -456,6 +456,34 @@
     flex: 1;
     justify-content: center;
   }
+
+  .admin-card {
+    padding: 18px 14px;
+  }
+
+  .admin-card__header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .admin-search {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .admin-tabs {
+    overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 2px;
+  }
+
+  .product-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ---------- Header actions row ---------- */

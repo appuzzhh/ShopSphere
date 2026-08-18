@@ -286,6 +286,16 @@
   .status-stepper__label {
     font-size: 10px;
   }
+
+  .order-card__top,
+  .order-card__meta,
+  .order-card__actions {
+    gap: 8px;
+  }
+
+  .order-card__status-badge {
+    white-space: normal;
+  }
 }
 
 /* ---------- Toolbar: search + filter tabs ---------- */

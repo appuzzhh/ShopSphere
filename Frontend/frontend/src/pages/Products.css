@@ -518,4 +518,22 @@
     flex-direction: column;
     gap: 10px;
   }
+
+  .products-toolbar {
+    align-items: stretch;
+  }
+
+  .sort-buttons {
+    width: 100%;
+  }
+
+  .sort-buttons button {
+    flex: 1 1 calc(50% - 10px);
+    min-width: 0;
+  }
+
+  .view-toggle {
+    width: 100%;
+    justify-content: center;
+  }
 }

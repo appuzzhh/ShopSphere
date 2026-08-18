@@ -6,11 +6,28 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 18px;
 
   padding: 18px 50px;
 
   background: var(--navbar);
   box-shadow: var(--shadow);
+}
+
+.navbar__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  gap: 16px;
+}
+
+.nav-panel {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+  width: 100%;
 }
 
 .logo {
@@ -21,6 +38,7 @@
   display: flex;
   align-items: center;
   gap: 10px;
+  flex-shrink: 0;
 }
 
 .logo-icon {
@@ -165,40 +183,89 @@
 
 /* Tablet */
 
-@media(max-width:992px){
+@media (max-width: 992px) {
+  .navbar {
+    padding: 18px 25px;
+  }
 
-.navbar{
-    padding:18px 25px;
-}
+  .nav-links {
+    gap: 18px;
+  }
 
-.nav-links{
-    gap:18px;
-}
-
-.logo{
-    font-size:24px;
-}
-
+  .logo {
+    font-size: 24px;
+  }
 }
 
 /* Mobile */
+@media (max-width: 768px) {
+  .navbar {
+    display: block;
+    padding: 16px 18px;
+  }
 
-@media(max-width:768px){
+  .navbar__row {
+    display: flex;
+    width: 100%;
+  }
 
-.navbar{
-    flex-direction:column;
-    gap:18px;
-    padding:20px;
+  .nav-toggle {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.04);
+    color: white;
+    flex-shrink: 0;
+  }
+
+  .nav-panel {
+    display: none;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    width: 100%;
+    padding-top: 16px;
+  }
+
+  .nav-panel.open {
+    display: flex;
+  }
+
+  .nav-links,
+  .user-section {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+
+  .nav-links a,
+  .user-section a,
+  .user-section button,
+  .welcome {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-search {
+    width: 100%;
+  }
+
+  .nav-search__input {
+    width: 100%;
+  }
+
+  .user-section {
+    justify-content: center;
+  }
 }
 
-.nav-links{
-    flex-wrap:wrap;
-    justify-content:center;
-}
-
-.user-section{
-    flex-wrap:wrap;
-    justify-content:center;
-}
-
+@media (min-width: 769px) {
+  .nav-toggle {
+    display: none;
+  }
 }

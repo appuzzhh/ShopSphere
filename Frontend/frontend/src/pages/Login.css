@@ -318,8 +318,23 @@
 }
 
 @media (max-width: 480px) {
+  .login-container {
+    padding: 20px 14px;
+  }
+
   .login-card {
-    padding: 28px 22px;
+    padding: 24px 18px;
+  }
+
+  .login-form__row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .login-btn,
+  .google-btn {
+    width: 100%;
   }
 }
 
